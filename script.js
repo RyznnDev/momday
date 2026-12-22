@@ -171,6 +171,7 @@ function openEnvelope() {
   if (isOpened) return;
   isOpened = true;
 
+  hero.classList.remove('returned');
   hero.classList.add('opening');
   playMusicOnOpen();
   fireConfetti();
@@ -222,6 +223,7 @@ function closeEnvelope() {
     mainContent.classList.add('hidden');
     mainContent.style.opacity = '';
     hero.classList.remove('hidden', 'opening');
+    hero.classList.add('returned');
     hero.style.opacity = 0;
     envelope.style.transform = '';
     isOpened = false;
