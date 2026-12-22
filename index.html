@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Hari Ibu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600;700&family=Fredoka:wght@500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="music-player" id="musicPlayer">
+    <div class="music-disc" id="musicDisc">
+      <span>♪</span>
+    </div>
+    <div class="music-info">
+      <strong class="music-title">A Song for Mom</strong>
+      <span class="music-artist">now playing</span>
+    </div>
+    <button id="playPauseBtn" class="music-btn" aria-label="Play or Pause">
+      <svg id="playIcon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="pauseIcon" class="hidden" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </button>
+    <audio id="bgMusic" src="assets/audio/music.mp4" loop preload="auto" autoplay playsinline></audio>
+  </div>
+
+  <div class="bg-flowers" aria-hidden="true">
+    <span class="bg-flower bf1">✿</span>
+    <span class="bg-flower bf2">❀</span>
+    <span class="bg-flower bf3">✿</span>
+    <span class="bg-flower bf4">❀</span>
+    <span class="bg-flower bf5">✿</span>
+    <span class="bg-flower bf6">❀</span>
+    <span class="bg-flower bf7">✿</span>
+    <span class="bg-flower bf8">❀</span>
+  </div>
+
+  <section id="hero" class="section pink-bg hero">
+    <div class="floating-hearts" aria-hidden="true">
+      <span>✿</span><span>❀</span><span>✿</span><span>❀</span><span>✿</span>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow">a little surprise</p>
+      <h1>i have something</h1>
+      <p class="script-text">for you, Mom.</p>
+    </div>
+
+    <button id="envelope" class="envelope" aria-label="Buka amplop">
+      <div class="envelope-back"></div>
+      <div class="envelope-letter">
+        <div class="letter-peek">
+          <span>Untuk Mama</span>
+        </div>
+      </div>
+      <div class="envelope-front"></div>
+      <div class="envelope-flap"></div>
+      <div class="envelope-flower" aria-hidden="true">
+        <span class="flower-petal p1"></span>
+        <span class="flower-petal p2"></span>
+        <span class="flower-petal p3"></span>
+        <span class="flower-petal p4"></span>
+        <span class="flower-petal p5"></span>
+        <span class="flower-center"></span>
+        <span class="flower-leaf leaf-l"></span>
+        <span class="flower-leaf leaf-r"></span>
+      </div>
+    </button>
+
+    <p class="hint"><span class="hint-arrow">↷</span> tap the envelope to open</p>
+  </section>
+
+  <main id="mainContent" class="hidden">
+
+    <section class="section green-bg letter-section" id="letterSection">
+      <div class="section-inner">
+        <div class="header-card">
+          <div class="photo-wrap">
+            <div class="photo-sticker">
+              <img src="assets/images/photo.png" alt="Foto untuk Mama" class="sticker-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="photo-fallback" aria-hidden="true">
+                <span class="photo-fallback-icon">🌸</span>
+                <span class="photo-fallback-text">a photo for mom</span>
+              </div>
+            </div>
+            <!-- GANTI SRC BUNGA DI SINI: taruh file bungamu di assets/images/flower.png (atau ganti path src di bawah) -->
+            <img src="assets/images/flower.png" alt="Bunga" class="flower-photo flower-photo-1" onload="this.nextElementSibling.style.display='none';" onerror="this.style.display='none';" />
+            <div class="flower-ornament flower-fallback" aria-hidden="true"><span class="fb-petal p1"></span><span class="fb-petal p2"></span><span class="fb-petal p3"></span><span class="fb-petal p4"></span><span class="fb-petal p5"></span><span class="fb-center"></span><span class="fb-leaf"></span><span class="fb-leaf fb-leaf-2"></span></div>
+            <div class="photo-flower photo-flower-2" aria-hidden="true">❀<span class="mini-leaf"></span></div>
+            <div class="photo-flower photo-flower-3" aria-hidden="true">✿<span class="mini-leaf"></span></div>
+            <div class="sparkle sparkle-1" aria-hidden="true">✦</div>
+            <div class="sparkle sparkle-2" aria-hidden="true">✦</div>
+          </div>
+          <div class="title-wrap">
+            <p class="title-tag">for the heart of our home</p>
+            <h2 class="bday-title"><span class="bday-line">Selamat</span><span class="bday-line">Hari Ibu</span></h2>
+            <p class="title-sub">thank you for all your love 🌷</p>
+          </div>
+        </div>
+
+        <article class="letter-card">
+          <p class="letter-greeting">Untuk Mama tersayang,</p>
+          <p>
+            Selamat Hari Ibu. Terima kasih untuk setiap doa, pelukan, dan pengorbanan yang mama berikan tanpa pernah menghitung lelah.
+            Dari hal-hal kecil sampai hal besar, kasih sayang mama selalu jadi kekuatan kami.
+          </p>
+          <p>
+            Semoga mama selalu sehat, bahagia, dan dikelilingi cinta setiap hari. Semoga mama juga punya waktu untuk istirahat,
+            tersenyum lebih banyak, dan merasakan hangatnya kasih yang selama ini mama berikan ke keluarga.
+          </p>
+          <p>
+            We love you more than words can say. Hari ini dan setiap hari, mama selalu istimewa.
+          </p>
+          <p class="signature">Dengan cinta,<br><span class="signature-name">anakmu yang selalu sayang Mama</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallerySection">
+      <div class="section-inner">
+        <p class="eyebrow">little memories</p>
+        <h2 class="notes-title gallery-title">Mini galeri, <span class="script-inline">untuk Mama</span></h2>
+        <p class="subtitle gallery-subtitle">beberapa momen hangat yang selalu ingin diingat.</p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card g1">
+            <div class="gallery-polaroid floaty">
+              <img src="assets/images/foto1.jpeg" alt="Kenangan 1" class="gallery-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-fallback"><span>🌷</span><small>photo 1</small></div>
+            </div>
+            <figcaption>senyum hangatmu</figcaption>
+          </figure>
+          <figure class="gallery-card g2">
+            <div class="gallery-polaroid floaty">
+              <img src="assets/images/foto3.jpeg" alt="Kenangan 2" class="gallery-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-fallback"><span>🌸</span><small>photo 2</small></div>
+            </div>
+            <figcaption>pelukan ternyaman</figcaption>
+          </figure>
+          <figure class="gallery-card g3">
+            <div class="gallery-polaroid floaty">
+              <img src="assets/images/foto2.jpeg" alt="Kenangan 3" class="gallery-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="gallery-fallback"><span>💐</span><small>photo 3</small></div>
+            </div>
+            <figcaption>momen favorit kami</figcaption>
+          </figure>
+        </div>
+
+        <button id="backToEnvelopeBtn" class="btn-back" type="button">
+          <span class="btn-back-icon">↶</span> Kembali ke Amplop
+        </button>
+      </div>
+    </section>
+
+
+
+    <section class="section pink-bg notes-section" id="notesSection">
+      <div class="section-inner">
+        <p class="eyebrow">a little jar of love</p>
+        <h2 class="notes-title">Little notes, <span class="script-inline">for Mama</span></h2>
+        <p class="subtitle">give it a little shake, or tap a note to read it.</p>
+
+        <div class="jar-wrapper">
+          <div class="jar-lid">
+            <div class="jar-lid-top"></div>
+            <div class="jar-lid-rim"></div>
+          </div>
+          <div class="jar-glass">
+            <div class="jar-shine"></div>
+            <canvas id="jarCanvas" width="280" height="360"></canvas>
+          </div>
+          <div class="jar-label">for mom</div>
+        </div>
+
+        <button id="shakeBtn" class="btn-shake">
+          <span class="btn-shake-icon">✿</span> Shake it!
+        </button>
+      </div>
+    </section>
+
+    <footer class="footer pink-bg">
+      <p>Terimakasih <span class="footer-heart">♥</span> sudah menjadi ibu terbaik</p>
+    </footer>
+  </main>
+
+  <div id="noteModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle">
+    <div class="modal-card">
+      <div class="modal-icon">🌸</div>
+      <p class="modal-label" id="noteModalTitle">a little note for Mama</p>
+      <p id="noteText" class="modal-text"></p>
+      <button id="closeModalBtn" class="btn-close">close</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
